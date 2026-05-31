@@ -1,0 +1,50 @@
+{
+  "name": "eidos-company-formation",
+  "version": "0.1.0",
+  "description": "Turn company formation from vague admin work into verified state, evidence, blockers, and approval-gated next actions.",
+  "author": {
+    "name": "Eidos AGI",
+    "email": "daniel@eidosagi.com",
+    "url": "https://github.com/eidos-agi"
+  },
+  "homepage": "https://github.com/eidos-agi/eidos-company-formation",
+  "repository": "https://github.com/eidos-agi/eidos-company-formation",
+  "license": "MIT",
+  "keywords": [
+    "company-formation",
+    "llc",
+    "startup-ops",
+    "governance",
+    "evidence",
+    "linear",
+    "drive",
+    "eidos-agi"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Eidos Company Formation",
+    "shortDescription": "Run evidence-first company formation workflows.",
+    "longDescription": "Eidos Company Formation helps Codex coordinate entity setup, ownership decisions, filing blockers, registered-agent choices, tax IDs, banking readiness, Workspace/domain setup, expenses, and launch governance without pretending that notes are completed filings. It keeps official submissions, payments, credentials, and legal/tax commitments approval-gated.",
+    "developerName": "Eidos AGI",
+    "category": "Productivity",
+    "capabilities": [
+      "Formation Planning",
+      "Governance",
+      "Evidence Tracking",
+      "Approval Boundaries",
+      "Linear",
+      "Google Drive"
+    ],
+    "websiteURL": "https://github.com/eidos-agi/eidos-company-formation",
+    "privacyPolicyURL": "https://github.com/eidos-agi/eidos-company-formation",
+    "termsOfServiceURL": "https://github.com/eidos-agi/eidos-company-formation",
+    "defaultPrompt": [
+      "Use Eidos Company Formation to check what is blocking this entity setup.",
+      "Turn this new company idea into formation workstreams with evidence and approvals.",
+      "Audit this formation checklist against live official sources before we file."
+    ],
+    "brandColor": "#2563EB",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/logo.svg"
+  }
+}
